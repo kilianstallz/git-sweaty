@@ -10853,5 +10853,18 @@
     "start_date_local": "2026-11-27T18:17:18Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 3781.6,
+    "elevation_gain": 6.0,
+    "id": "21150865635",
+    "moving_time": 2616.0,
+    "name": "Lauf am Morgen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T09:26:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
