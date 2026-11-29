@@ -10866,5 +10866,18 @@
     "start_date_local": "2026-11-28T09:26:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 3937.2,
+    "elevation_gain": 3.0,
+    "id": "21163038203",
+    "moving_time": 2323.0,
+    "name": "Lauf am Morgen",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T10:15:00Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
