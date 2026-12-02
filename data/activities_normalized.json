@@ -10879,5 +10879,31 @@
     "start_date_local": "2026-11-29T10:15:00Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 3569.4,
+    "elevation_gain": 9.0,
+    "id": "21187662740",
+    "moving_time": 2105.0,
+    "name": "Mittagslauf",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T12:00:54Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 717.3,
+    "elevation_gain": 1.0,
+    "id": "21192114991",
+    "moving_time": 605.0,
+    "name": "Kinderwagen Sprint",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-01T19:00:45Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
