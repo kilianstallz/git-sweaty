@@ -10957,5 +10957,18 @@
     "start_date_local": "2026-12-07T16:43:12Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 454.4,
+    "elevation_gain": 5.0,
+    "id": "21321492386",
+    "moving_time": 367.0,
+    "name": "Spaziergang am Nachmittag",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-12T17:44:38Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
