@@ -7595,6 +7595,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21321492386",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Schwimmen am Morgen",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21327750050",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 14,
+      "name": "Lauf am Nachmittag",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21331899518",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13710,6 +13728,26 @@
           "distance": 2489.8,
           "elevation_gain": 8.0,
           "moving_time": 1422.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21331899518"
+          ],
+          "count": 1,
+          "distance": 4409.8,
+          "elevation_gain": 23.0,
+          "moving_time": 2379.0
+        }
+      },
+      "Swim": {
+        "2026-12-13": {
+          "activity_ids": [
+            "21327750050"
+          ],
+          "count": 1,
+          "distance": 185.9,
+          "elevation_gain": 0.0,
+          "moving_time": 596.0
         }
       },
       "VirtualRide": {
@@ -14471,7 +14509,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:45:45.138381+00:00",
+  "generated_at": "2026-12-14T05:22:24.054123+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/118521784",
   "repo": "kilianstallz/git-sweaty",

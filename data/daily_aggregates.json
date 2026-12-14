@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:45:45.127916+00:00",
+  "generated_at": "2026-12-14T05:22:24.043637+00:00",
   "years": {
     "2022": {
       "WeightTraining": {
@@ -6113,6 +6113,26 @@
           "distance": 2489.8,
           "elevation_gain": 8.0,
           "moving_time": 1422.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21331899518"
+          ],
+          "count": 1,
+          "distance": 4409.8,
+          "elevation_gain": 23.0,
+          "moving_time": 2379.0
+        }
+      },
+      "Swim": {
+        "2026-12-13": {
+          "activity_ids": [
+            "21327750050"
+          ],
+          "count": 1,
+          "distance": 185.9,
+          "elevation_gain": 0.0,
+          "moving_time": 596.0
         }
       },
       "VirtualRide": {
