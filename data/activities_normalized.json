@@ -10996,5 +10996,44 @@
     "start_date_local": "2026-12-13T14:37:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 505.8,
+    "elevation_gain": 0.0,
+    "id": "21339678992",
+    "moving_time": 324.0,
+    "name": "Morgentraining",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-14T10:39:32Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21342441845",
+    "moving_time": 2224.0,
+    "name": "Fahrt am Nachmittag",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-14T15:23:13Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 300.0,
+    "elevation_gain": 0.0,
+    "id": "21351230190",
+    "moving_time": 439.0,
+    "name": "Schwimmen am Morgen",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-15T10:11:46Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
