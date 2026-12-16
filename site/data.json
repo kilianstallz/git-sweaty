@@ -7649,6 +7649,24 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21353806902",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 13,
+      "name": "Schwimmen am Nachmittag",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21365274239",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 14,
+      "name": "Schwimmen am Nachmittag",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21365748114",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13803,6 +13821,16 @@
           "distance": 700.0,
           "elevation_gain": 0.0,
           "moving_time": 973.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21365274239",
+            "21365748114"
+          ],
+          "count": 2,
+          "distance": 592.2,
+          "elevation_gain": 0.0,
+          "moving_time": 1843.0
         }
       },
       "VirtualRide": {
@@ -14573,7 +14601,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:14:10.438271+00:00",
+  "generated_at": "2026-12-16T22:26:35.437241+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/118521784",
   "repo": "kilianstallz/git-sweaty",
