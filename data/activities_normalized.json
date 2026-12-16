@@ -11035,5 +11035,18 @@
     "start_date_local": "2026-12-15T10:11:46Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 400.0,
+    "elevation_gain": 0.0,
+    "id": "21353806902",
+    "moving_time": 534.0,
+    "name": "Schwimmen am Nachmittag",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-15T14:26:13Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
