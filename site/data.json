@@ -7667,6 +7667,33 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21365748114",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 9,
+      "name": "Spaziergang am Morgen",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21374285888",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 13,
+      "name": "Spaziergang am Nachmittag",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21376455463",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 14,
+      "name": "Lauf am Nachmittag",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21376853860",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13800,6 +13827,15 @@
           "distance": 4409.8,
           "elevation_gain": 23.0,
           "moving_time": 2379.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21376853860"
+          ],
+          "count": 1,
+          "distance": 3211.3,
+          "elevation_gain": 23.0,
+          "moving_time": 1879.0
         }
       },
       "Swim": {
@@ -14455,6 +14491,16 @@
           "distance": 454.4,
           "elevation_gain": 5.0,
           "moving_time": 367.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21374285888",
+            "21376455463"
+          ],
+          "count": 2,
+          "distance": 2071.9,
+          "elevation_gain": 16.0,
+          "moving_time": 2001.0
         }
       },
       "WeightTraining": {
@@ -14601,7 +14647,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:26:35.437241+00:00",
+  "generated_at": "2026-12-17T19:28:14.147084+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/118521784",
   "repo": "kilianstallz/git-sweaty",
