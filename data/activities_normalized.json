@@ -11113,5 +11113,18 @@
     "start_date_local": "2026-12-17T14:02:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 5392.6,
+    "elevation_gain": 14.0,
+    "id": "21543181205",
+    "moving_time": 3947.0,
+    "name": "Spaziergang am Morgen",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2027-01-01T10:53:08Z",
+    "type": "Walk",
+    "year": 2027
   }
 ]

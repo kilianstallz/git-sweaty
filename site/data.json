@@ -7694,6 +7694,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21376853860",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 10,
+      "name": "Spaziergang am Morgen",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21543181205",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -14645,9 +14654,22 @@
           "moving_time": 324.0
         }
       }
+    },
+    "2027": {
+      "Walk": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21543181205"
+          ],
+          "count": 1,
+          "distance": 5392.6,
+          "elevation_gain": 14.0,
+          "moving_time": 3947.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:07:41.595898+00:00",
+  "generated_at": "2027-01-01T21:31:03.138519+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/118521784",
   "repo": "kilianstallz/git-sweaty",
@@ -14727,6 +14749,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
